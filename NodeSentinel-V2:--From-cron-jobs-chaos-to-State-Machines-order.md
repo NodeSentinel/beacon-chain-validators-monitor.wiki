@@ -69,7 +69,7 @@ Adopting a state machine architecture has transformed our project, providing the
 We invite you to see what we're building:
 
 - **Try the tool:** [node-sentinel.xyz](https://node-sentinel.xyz) — monitor your validators and get instant alerts.  
-- **See the code:** our [open-source repository](#) — we’d love your feedback and contributions.  
+- **See the code:** our [open-source repository](https://github.com/NodeSentinel/beacon-indexer) — we’d love your feedback and contributions.  
 - **Explore the architecture:** check our [visual state machine models](https://stately.ai/registry/editor/62068dfa-b0d5-42fc-8cfb-03389c33d4f6?machineId=1b02c5cf-605d-4ea6-afdf-3b173b4c0079&mode=design).  
 - **Preview what’s next:** the [v2 explorer](https://v2-node-sentinel.vercel.app/) — our new UI in development.  
 

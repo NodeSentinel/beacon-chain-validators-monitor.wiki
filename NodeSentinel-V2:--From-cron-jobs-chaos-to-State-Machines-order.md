@@ -1,4 +1,4 @@
-Our vision is to create the ultimate monitoring tool, focused entirely on the needs of operators.
+Our vision is to create a monitoring tool, focused entirely on the needs of operators.
 
 Our v1 focused on simplicity: by providing a ready-to-start Telegram bot, zero-configuration needed, to emit alerts for when things go wrong, and a dashboard with the most important stats. For Our v2, that's just the beginning. We're building a combination between an advanced dashboard and an operator-focused explorer where you can track every important event: deposits, consolidations, missed attestations, proposed blocks, detailed reward breakdowns, etc. For those who need to integrate this data into their own systems, we're also developing a full-featured API. And to ensure alerts reach you wherever you are, we're adding more integrations like Discord and email.
 

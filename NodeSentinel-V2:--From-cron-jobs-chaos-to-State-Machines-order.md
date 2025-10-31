@@ -50,8 +50,6 @@ The **Slot Processor** is the workhorse. Upon starting, it runs initial checks:
   - attester_slashings  
   - multiple reward types (block, sync, and execution layer)
 
----
-
 ## From Raw Data to a Space-Efficient Storage Strategy
 
 Our entire data strategy is designed for efficiency, allowing the indexer to run on lightweight servers. We use two formats for hourly data:
@@ -63,8 +61,6 @@ Our entire data strategy is designed for efficiency, allowing the indexer to run
    Another hourly table stores granular event data. To keep this extremely space-efficient, we don't store large JSON objects. Instead, we store data points in a compact, ordered string.
 
 An operator can define a threshold for how much granular history to keep. Once data ages past this threshold, our system automatically prunes it, ensuring the database remains lean and cost-effective.
-
----
 
 ## A More Predictable Future
 
